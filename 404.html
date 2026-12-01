@@ -6,6 +6,7 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>html,body{overflow-x:clip}html{touch-action:manipulation}</style>
 <title>Not Here · Kioura Collective</title>
 <meta name="description" content="This page does not exist.">
 <meta name="color-scheme" content="dark">
@@ -23,7 +24,8 @@
 .gm-f{stroke:color-mix(in oklab,var(--gem) 35%,#fff);stroke-opacity:.55;stroke-width:.32;stroke-linejoin:round}
 .gm-rim{fill:none;stroke-width:1.1}.gm-glint{fill:#fff}.gm-glow{fill:#fff}
 html{background:#0c0a12;color:#f1ebf7;font:17px/1.6 "Figtree",system-ui,sans-serif}
-body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}
+body{margin:0;box-sizing:border-box;min-height:100svh;display:grid;place-items:center;text-align:center;
+  padding:calc(env(safe-area-inset-top,0px) + 24px) 24px calc(env(safe-area-inset-bottom,0px) + 24px)}
 h1{font:400 clamp(30px,5vw,48px)/1.1 "Marcellus",Georgia,serif;margin:20px 0 10px}
 p{color:#a39ab6;margin:0 0 24px}
 a{color:#f4b48e;display:inline-block;min-height:44px;line-height:44px}
